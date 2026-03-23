@@ -1,7 +1,5 @@
-# Roundel Registry
-
+# Roundel 
 Short-Axis Segementation App.
-
 
 ![Demo](Roundel_Demo.gif)
 
